@@ -1,13 +1,14 @@
 {
-    "version":  "2.0.4",
+    "version":  "2.0.5",
     "releaseNotes":  [
-                         "Export & Combine PDF enhancements and reliability fixes",
-                         "Automatic fallback when paper size is not matched (prevents crash)",
-                         "Auto cleanup of PCP and temporary image files during DWG export",
-                         "Safely handle file-in-use and access exceptions when saving combined PDF"
+                         "Print tool now prints through Revit Print with auto-created paper sizes and per-sheet progress",
+                         "Reprint selected sheets only and splice them into the existing combined PDF",
+                         "Combined PDF now follows sheet number order",
+                         "Shared in-window notifications (snackbar) replace modal message boxes",
+                         "Print temp files and log moved to the ApexPrint folder in ProgramData"
                      ],
-    "downloadUrl":  "https://github.com/nguyenly44/rinco-modeling-releases/releases/download/v2.0.4/ApexModeling.msi",
+    "downloadUrl":  "https://github.com/nguyenly44/rinco-modeling-releases/releases/download/v2.0.5/ApexModeling.msi",
     "mandatory":  false,
-    "releaseDate":  "2026-10-16",
+    "releaseDate":  "2026-11-02",
     "minRevitVersion":  "2022"
 }
