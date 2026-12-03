@@ -1,14 +1,16 @@
 {
-    "version":  "2.0.5",
-    "releaseNotes":  [
-                         "Print tool now prints through Revit Print with auto-created paper sizes and per-sheet progress",
-                         "Reprint selected sheets only and splice them into the existing combined PDF",
-                         "Combined PDF now follows sheet number order",
-                         "Shared in-window notifications (snackbar) replace modal message boxes",
-                         "Print temp files and log moved to the ApexPrint folder in ProgramData"
-                     ],
-    "downloadUrl":  "https://github.com/nguyenly44/rinco-modeling-releases/releases/download/v2.0.5/ApexModeling.msi",
-    "mandatory":  false,
-    "releaseDate":  "2026-11-02",
-    "minRevitVersion":  "2022"
+    "version": "2.0.6",
+    "releaseNotes": [
+        "Reo 3D: new Opening tab (trimmer and supplementary bars, optional couplers), Mark box for shear ties",
+        "Reo 3D: rebar numbering by shape and length, lap reduce keeps Maximum Spacing and handles touching sets",
+        "Create Sheets: duplicating no longer fails with 'Sheet Number is already in use'; sheet and title block parameters are copied",
+        "Print: faster and more reliable loading, modern folder picker",
+        "Auto View & Sheet: correct view type per view, UNDER views placed on sheets, missing views can be added to existing sheets in the right order",
+        "Arrange Views: title kept on the view drawn on top of a stack",
+        "Reload CAD Links: modern folder picker"
+    ],
+    "downloadUrl": "https://github.com/nguyenly44/rinco-modeling-releases/releases/download/v2.0.6/ApexModeling.msi",
+    "mandatory": false,
+    "releaseDate": "2026-12-03",
+    "minRevitVersion": "2022"
 }
